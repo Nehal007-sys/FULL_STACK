@@ -1,84 +1,19 @@
-# Practical 6: Forms and Routing in React
+# React + Vite
 
-## 📌 Aim
-To build a multi-page React application using React Router and create a contact form with input validation.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-## 📖 Description
-This practical demonstrates how to create a multi-page web application using React.js and React Router. The application contains three pages: Home, About, and Contact. Navigation between pages is handled using React Router without reloading the entire page.
+Currently, two official plugins are available:
 
-The Contact page contains a form with Name, Email, and Message fields. Form validation is implemented to display error messages when users submit empty or invalid inputs.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## 🚀 Technologies Used
-- React.js
-- JavaScript
-- React Router DOM
-- HTML
-- CSS
-- Vite
+## React Compiler
 
-## ✨ Features
-- Multi-page navigation
-- Home Page
-- About Page
-- Contact Page
-- Contact form
-- Form validation
-- Error messages for invalid inputs
-- Client-side routing
+The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
 
-## 📂 Project Structure
-```text
-practical-6/
-├── src/
-│   ├── App.jsx
-│   ├── App.css
-│   ├── main.jsx
-│   └── ...
-├── public/
-├── package.json
-└── README.md
-```
+Note: This will impact Vite dev & build performances.
+You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
 
-## ⚙️ Installation and Setup
+## Expanding the Oxlint configuration
 
-### 1. Clone the Repository
-```bash
-git clone <repository-url>
-```
-
-### 2. Navigate to the Project Directory
-```bash
-cd practical-6
-```
-
-### 3. Install Dependencies
-```bash
-npm install
-```
-
-### 4. Install React Router
-```bash
-npm install react-router-dom
-```
-
-### 5. Run the Application
-```bash
-npm run dev
-```
-
-Open the local URL provided by Vite in your browser.
-
-## 🧠 Concepts Learned
-- React Components
-- React Router DOM
-- BrowserRouter
-- Routes and Route
-- Link
-- useState Hook
-- Controlled Components
-- Event Handling
-- Form Validation
-- Conditional Rendering
-
-## 🎯 Outcome
-Successfully developed
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
