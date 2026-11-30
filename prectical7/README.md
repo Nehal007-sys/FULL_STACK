@@ -1,84 +1,19 @@
-# Practical 7: API Integration in React
+# React + Vite
 
-## 📌 Aim
-To develop a React application that fetches and displays data from an external API using `fetch()`, React Hooks, and API integration concepts.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## 📖 Description
-This practical demonstrates API integration in React.js by fetching data from an external API using the Fetch API. React Hooks such as `useState` and `useEffect` are used to manage application state and handle API requests.
+Currently, two official plugins are available:
 
-The application retrieves data from JSONPlaceholder and dynamically displays the fetched data using React components. It also handles loading states and errors during the API request.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## 🚀 Technologies Used
-- React.js
-- JavaScript
-- HTML
-- CSS
-- Vite
-- Fetch API
-- JSONPlaceholder API
+## React Compiler
 
-## ✨ Features
-- Fetch data from an external API
-- Display API data dynamically
-- Use of React Hooks
-- Loading state management
-- Error handling
-- Dynamic rendering using `map()`
+The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
 
-## 🌐 API Used
-**JSONPlaceholder**
+Note: This will impact Vite dev & build performances.
+You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
 
-API Endpoint:
-`https://jsonplaceholder.typicode.com/users`
+## Expanding the ESLint configuration
 
-JSONPlaceholder is a free fake REST API used for testing and learning API integration.
-
-## 📂 Project Structure
-```text
-practical-7/
-├── src/
-│   ├── App.jsx
-│   ├── App.css
-│   ├── main.jsx
-│   └── ...
-├── public/
-├── package.json
-└── README.md
-```
-
-## ⚙️ Installation and Setup
-
-### 1. Clone the Repository
-```bash
-git clone <repository-url>
-```
-
-### 2. Navigate to the Project Directory
-```bash
-cd practical-7
-```
-
-### 3. Install Dependencies
-```bash
-npm install
-```
-
-### 4. Run the Application
-```bash
-npm run dev
-```
-
-Open the local URL provided by Vite in your browser.
-
-## 🧠 Concepts Learned
-- API (Application Programming Interface)
-- Fetch API
-- HTTP Requests
-- JSON Data
-- `useState()` Hook
-- `useEffect()` Hook
-- Asynchronous JavaScript
-- Promises
-- `async/await`
-- Loading State
-- Error
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
