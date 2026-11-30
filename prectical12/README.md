@@ -1,78 +1,19 @@
-# Practical 12: React, Node.js, Express and MongoDB Integration
+# React + Vite
 
-## 📌 Aim
-To develop a Task Management System by integrating React.js frontend with Node.js, Express.js backend, and MongoDB database using Axios and REST APIs.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## 📖 Description
-This practical demonstrates full-stack web application development by integrating React.js with a Node.js and Express.js backend and MongoDB database.
+Currently, two official plugins are available:
 
-The application allows users to manage tasks by adding new tasks, displaying stored tasks, and deleting tasks. Axios is used to communicate between the React frontend and the Express REST API. MongoDB is used to store task data permanently, and Mongoose is used to interact with the database.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## 🚀 Technologies Used
-- React.js
-- JavaScript
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
-- Axios
-- HTML
-- CSS
-- Vite
+## React Compiler
 
-## ✨ Features
-- Add new tasks
-- Display tasks from MongoDB
-- Delete tasks
-- REST API integration
-- Axios for frontend-backend communication
-- MongoDB data persistence
-- Responsive user interface
+The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
 
-## 🏗️ Application Architecture
+Note: This will impact Vite dev & build performances.
+You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
 
-```text
-React Frontend
-      |
-      | Axios HTTP Requests
-      |
-Express.js REST API
-      |
-      | Mongoose
-      |
-MongoDB Database
-```
+## Expanding the ESLint configuration
 
-## 📂 Project Structure
-
-```text
-practical-12/
-├── frontend/
-│   ├── src/
-│   │   ├── App.jsx
-│   │   ├── App.css
-│   │   └── ...
-│   ├── package.json
-│   └── ...
-│
-├── backend/
-│   ├── config/
-│   ├── models/
-│   ├── controllers/
-│   ├── routes/
-│   ├── server.js
-│   ├── package.json
-│   └── ...
-│
-└── README.md
-```
-
-## ⚙️ Installation and Setup
-
-### 1. Clone the Repository
-
-```bash
-git clone <repository-url>
-```
-
-### 2. Navigate
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
